@@ -44,13 +44,11 @@ The dataset contains 8,523 records and 10 columns.
 
 ### Page 1 – Instamart Sales Dashboard
 
-![Dashboard Page 1](Screenshots/Instamart%20Project%20Page%201%20Snapshot.webp)
-![Page 1](Screenshots/Instamart%20Project%20Page%201%20Snapshot.webp)
+![Dashboard Page 1](Screenshots/Instamart%20Project%20Page%201%20Snapshot.jpg)
 
 ### Page 2 – Instamart Sales Dashboard 2.0
 
-![Dashboard Page 2](Screenshots/Instamart%20Project%20Page%202%20Snapshot.webp)
-![Page 2](Screenshots/Instamart%20Project%20Page%202%20Snapshot.webp)
+![Dashboard Page 2](Screenshots/Instamart%20Project%20Page%202%20Snapshot.jpg)
 
 ## 🔍 Key Business Insights
 
