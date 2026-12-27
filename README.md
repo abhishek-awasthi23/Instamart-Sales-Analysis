@@ -45,10 +45,12 @@ The dataset contains 8,523 records and 10 columns.
 ### Page 1 – Instamart Sales Dashboard
 
 ![Dashboard Page 1](Screenshots/Instamart%20Project%20Page%201%20Snapshot.webp)
+![Page 1](Screenshots/Instamart%20Project%20Page%201%20Snapshot.webp)
 
 ### Page 2 – Instamart Sales Dashboard 2.0
 
 ![Dashboard Page 2](Screenshots/Instamart%20Project%20Page%202%20Snapshot.webp)
+![Page 2](Screenshots/Instamart%20Project%20Page%202%20Snapshot.webp)
 
 ## 🔍 Key Business Insights
 
@@ -74,7 +76,7 @@ The dataset contains 8,523 records and 10 columns.
 
 Aspiring Data Analyst | Excel | SQL | Python | Power BI
 
-GitHub: [Your GitHub Profile](https://github.com/abhishek-awasthi23)
+GitHub: [Abhishek Awasthi](https://github.com/abhishek-awasthi23)
 
 ---
 
