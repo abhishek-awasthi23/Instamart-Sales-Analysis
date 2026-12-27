@@ -41,7 +41,6 @@ The dataset contains 8,523 records and 10 columns.
 - Power Query – Data transformation and cleaning
 
 ## 📊 Dashboard Preview
-
 ### Page 1 – Instamart Sales Dashboard
 
 ![Dashboard Page 1](Screenshots/Instamart%20Project%20Page%201%20Snapshot.jpg)
