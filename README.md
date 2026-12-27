@@ -41,19 +41,20 @@ The dataset contains 8,523 records and 10 columns.
 - Power Query – Data transformation and cleaning
 
 ## 📊 Dashboard Preview
+
 ### Page 1 – Instamart Sales Dashboard
 
-![Dashboard Page 1](Screenshots/Instamart%20Project%20Page%201%20Snapshot.jpg)
+![Dashboard Page 1](Screenshots/Instamart%20Project%20Page%201%20Snapshot%20.jpg)
 
 ### Page 2 – Instamart Sales Dashboard 2.0
 
-![Dashboard Page 2](Screenshots/Instamart%20Project%20Page%202%20Snapshot.jpg)
+![Dashboard Page 2](Screenshots/Instamart%20Project%20Page%202%20Snapshot%20.jpg)
 
 ## 🔍 Key Business Insights
 
 1. **Total Sales:** Approximately 1.20 million.
 2. **Total Records:** 8,523.
-3. **Average Rating:** 3.92.
+3. **Average Rating:** 3.96.
 4. **Top Sales Category:** Fruits & Vegetables, generating approximately 178.15K in sales.
 5. **City Performance:** Tier 3 cities contribute the highest sales, approximately 472.21K.
 6. **Shop Type Performance:** Supermarket Type1 generates the highest sales, approximately 787.67K.
